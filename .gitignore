@@ -1,0 +1,34 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output
+/build/
+/bin/
+out/
+target/
+
+# Package and dependency caches
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
